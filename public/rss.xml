@@ -5,19 +5,51 @@
     <link>https://my.yonogamehq.com/</link>
     <atom:link href="https://my.yonogamehq.com/rss.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Latest applications and news updates]]></description>
-    <lastBuildDate>Sat, 26 Dec 2026 04:56:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:19:53 GMT</lastBuildDate>
     <image>
       <url>https://res.cloudinary.com/o3latewb/image/upload/f_png,q_auto:best,w_144,h_144,c_pad,b_transparent/v1798282138/vvnlx6dvnmk44pzcofsw.png</url>
       <title><![CDATA[YonoGameHQ Updates]]></title>
       <link>https://my.yonogamehq.com/</link>
     </image>
     <item>
-      <title><![CDATA[RULAMIN ITS DONE BRO 😘]]></title>
-      <link>https://my.yonogamehq.com/app/rulamin-its-done-bro</link>
-      <guid isPermaLink="true">https://my.yonogamehq.com/app/rulamin-its-done-bro</guid>
-      <category><![CDATA[General]]></category>
-      <description><![CDATA[]]></description>
-      <pubDate>Sat, 26 Dec 2026 04:56:53 GMT</pubDate>
+      <title><![CDATA[SPIN WINNER]]></title>
+      <link>https://my.yonogamehq.com/app/spin-winner</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/spin-winner</guid>
+      <category><![CDATA[All Yono, Yono Slots]]></category>
+      <description><![CDATA[Explore Spin Winner v4.1.2. Learn how its spinning-top arena physics, custom part tuning, offline tournament brackets, and one-thumb launch controls work.]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:19:53 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[SLOTS WINNER]]></title>
+      <link>https://my.yonogamehq.com/app/slots-winner</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/slots-winner</guid>
+      <category><![CDATA[All Yono, Yono Card]]></category>
+      <description><![CDATA[Explore Slots Winner v2.8.4. See how its sliding-column tile mechanics, lock-and-nudge strategy, offline stage packs, and lightweight Android controls work]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:19:38 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[JAIHO RUMMY]]></title>
+      <link>https://my.yonogamehq.com/app/jaiho-rummy</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/jaiho-rummy</guid>
+      <category><![CDATA[All Yono, Yono Slots]]></category>
+      <description><![CDATA[Explore Jaiho Rummy v3.4.0. Learn how its 13-card sequence mechanics, offline AI tables, auto-sort controls, and lightweight Android performance work.]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:19:26 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[EVER 777]]></title>
+      <link>https://my.yonogamehq.com/app/ever-777</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/ever-777</guid>
+      <category><![CDATA[All Yono, Yono Slots]]></category>
+      <description><![CDATA[Explore EVER 777 v1.1.0. Learn how its lightweight 18.6 MB mini-game hub, virtual coin vault, daily boosts, and casual Android controls work.]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:18:37 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[SPIN 101]]></title>
+      <link>https://my.yonogamehq.com/app/spin-101</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/spin-101</guid>
+      <category><![CDATA[All Yono, Yono Slots]]></category>
+      <description><![CDATA[Overview on YonoGameHQ. Explore its predictive wheel mechanics, offline arcade modes, virtual coin structure, and basic APK safety tips.]]></description>
+      <pubDate>Sat, 26 Dec 2026 17:20:02 GMT</pubDate>
     </item>
   </channel>
 </rss>

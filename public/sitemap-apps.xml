@@ -1,13 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://my.yonogamehq.com/app/rulamin-its-done-bro</loc>
-    <lastmod>2026-12-26T04:56:53+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/app/spin-winner</loc>
+    <lastmod>2026-12-26T18:19:53+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798261008/raszsgpjk2ptxjpevxvl.png</image:loc>
-      <image:title>RULAMIN ITS DONE BRO 😘</image:title>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798306847/vus4pk1ppny7wsidy3nj.webp</image:loc>
+      <image:title>SPIN WINNER</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/slots-winner</loc>
+    <lastmod>2026-12-26T18:19:38+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798308370/gxgpdjuncut5knctclxn.webp</image:loc>
+      <image:title>SLOTS WINNER</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/jaiho-rummy</loc>
+    <lastmod>2026-12-26T18:19:26+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798308522/c4qe1uevh73lypcug4ht.png</image:loc>
+      <image:title>JAIHO RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/ever-777</loc>
+    <lastmod>2026-12-26T18:18:37+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798308937/a5fe3ay1higqicnpjdto.webp</image:loc>
+      <image:title>EVER 777</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/spin-101</loc>
+    <lastmod>2026-12-26T17:20:02+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798304622/ufaf0zogbqfdssrb69io.png</image:loc>
+      <image:title>SPIN 101</image:title>
     </image:image>
   </url>
 </urlset>
