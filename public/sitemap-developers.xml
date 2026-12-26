@@ -2,8 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://my.yonogamehq.com/developers</loc>
-    <lastmod>2026-12-26T04:56:03+00:00</lastmod>
+    <lastmod>2026-12-26T07:03:06+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_512/v1798268566/wic3dplv2nerpqlstvom.png</image:loc>
+      <image:title>YonoGameHQ - Developer Profiles</image:title>
+    </image:image>
   </url>
 </urlset>
