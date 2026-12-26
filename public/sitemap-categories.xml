@@ -1,15 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://example.com/categories</loc>
-    <lastmod>2026-09-01T00:00:00+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/categories</loc>
+    <lastmod>2026-12-26T04:56:53+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.com/new-apps</loc>
-    <lastmod>2026-09-01T00:00:00+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/new-apps</loc>
+    <lastmod>2026-12-26T04:56:53+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/category/general</loc>
+    <lastmod>2026-12-26T04:56:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798261008/raszsgpjk2ptxjpevxvl.png</image:loc>
+      <image:title>YonoGameHQ - General</image:title>
+    </image:image>
   </url>
 </urlset>

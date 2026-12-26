@@ -35,6 +35,7 @@ export interface GlobalSettings {
   report_removal_content?: string;
   important_notice?: string;
   categories: string[];
+  category_metadata?: Record<string, { meta_title?: string; meta_description?: string; heading?: string; description?: string }>;
   banners: Banner[];
   last_updated?: string;
   secure_index_title?: string;
@@ -76,6 +77,10 @@ export interface GlobalSettings {
   news_meta_description?: string;
   videos_meta_title?: string;
   videos_meta_description?: string;
+  categories_meta_title?: string;
+  categories_meta_description?: string;
+  new_apps_meta_title?: string;
+  new_apps_meta_description?: string;
 }
 
 export interface NewsItem {
@@ -186,7 +191,53 @@ export interface VideoItem {
   is_draft?: boolean;
 }
 
-export const mockApps: any[] = [];
+export const mockApps: any[] = [
+  {
+    "updated_at": "2026-12-26T04:56:53.953Z",
+    "name": "RULAMIN ITS DONE BRO 😘",
+    "is_new": true,
+    "meta_title": "",
+    "screenshots_json": "[]",
+    "slug": "rulamin-its-done-bro",
+    "is_coming_soon": false,
+    "sync_to_public": true,
+    "serial_number": 1,
+    "created_at": "2026-12-26T04:53:48.524Z",
+    "icon_url": "https://res.cloudinary.com/o3latewb/image/upload/v1798261008/raszsgpjk2ptxjpevxvl.png",
+    "seo_description": "",
+    "reviews": 0,
+    "canonical_url": "/app/rulamin-its-done-bro",
+    "id": "uu898vfqk",
+    "rating": 5,
+    "custom_admin_box_heading": "",
+    "description_html": "",
+    "features_html": "",
+    "seo_keywords": "",
+    "review_count": 0,
+    "faqs": [],
+    "video_url": "",
+    "red_box_msg": "",
+    "screenshots": [],
+    "version": "1.0",
+    "seo_title": "",
+    "og_image_url": "",
+    "category": "General",
+    "idea_box_msg": "",
+    "developer": "Admin",
+    "meta_description": "",
+    "custom_admin_box_html": "",
+    "file_size": "Unknown",
+    "publish_date": "",
+    "release_notes": "",
+    "target_region": "",
+    "yellow_box_msg": "",
+    "is_hot": false,
+    "safety_status": "Verified",
+    "faqs_json": "[]",
+    "has_secure_link": false,
+    "link_configured": false
+  }
+];
 
 export const saveMockApps = (apps: any[]) => {
   try {
@@ -198,7 +249,7 @@ export const saveMockApps = (apps: any[]) => {
 };
 
 export const mockSettings: any = {
-  "site_title": "",
+  "site_title": "YonoGameHQ",
   "meta_description": "",
   "logo_url": "",
   "favicon_url": "",
@@ -210,40 +261,78 @@ export const mockSettings: any = {
   "ticker_text": "",
   "animations_enabled": true,
   "categories": [],
+  "category_metadata": {},
   "banners": [],
   "quick_links": [],
   "website_faqs": [],
   "developers": [],
-  "site_description": "",
-  "site_tagline": "",
-  "primary_color": "#10b981",
-  "contact_email": "",
-  "telegram_url": "",
-  "youtube_url": "",
-  "twitter_url": "",
-  "facebook_url": "",
-  "instagram_url": "",
-  "footer_text": "",
-  "copyright_text": "",
-  "seo_title": "",
-  "seo_description": "",
-  "seo_keywords": "",
-  "og_image": "",
-  "custom_head_scripts": "",
-  "maintenance_mode": false,
-  "last_updated": "",
-  "site_name": "",
-  "canonical_domain": "",
-  "privacy_content": "",
-  "terms_content": "",
-  "responsibility_content": "",
-  "report_removal_content": "",
+  "contact_meta_title": "",
+  "ethics_meta_description": "",
+  "about_meta_title": "",
+  "gemini_model": "gemini-2.5-flash",
+  "responsibility_meta_title": "",
+  "new_apps_meta_description": "",
+  "ethics_meta_title": "",
+  "videos_meta_description": "",
+  "privacy_meta_description": "",
   "important_notice": "",
-  "about_content": "",
+  "news_meta_description": "",
+  "developers_meta_title": "",
+  "social_links": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "linkedin": "",
+    "youtube": ""
+  },
+  "new_apps_meta_title": "",
+  "contact_response_time_text": "",
+  "categories_meta_description": "",
+  "terms_meta_description": "",
+  "cloudinary_upload_preset": "uploads",
+  "terms_content": "",
+  "last_updated": "2026-12-26T04:56:03.341Z",
+  "contact_meta_description": "",
+  "hero_title_color": "classic-dark",
+  "report_removal_meta_title": "",
+  "report_removal_content": "",
+  "hero_title_animation": "fade-in",
+  "hero_title_visible": true,
+  "about_meta_description": "",
+  "cloudinary_cloud_name": "o3latewb",
+  "important_notice_heading": "",
   "disclaimer_heading": "",
+  "disclaimer_meta_description": "",
+  "notice_meta_title": "",
+  "notice_meta_description": "",
+  "about_content": "",
+  "responsibility_meta_description": "",
+  "report_removal_meta_description": "",
+  "videos_meta_title": "",
+  "responsibility_content": "",
+  "privacy_content": "",
+  "contact_directory_disclaimer_text": "",
+  "privacy_meta_title": "",
+  "developers_meta_description": "",
   "ethics_heading": "",
+  "disclaimer_meta_title": "",
+  "categories_meta_title": "",
+  "news_meta_title": "",
+  "terms_meta_title": "",
+  "contact_telegram_warning": "",
+  "hero_title_style": "modern",
+  "faq_meta_title": "",
+  "faq_meta_description": "",
   "portal_heading": "",
-  "important_notice_heading": ""
+  "seo_keywords": "",
+  "hero_title_text": "",
+  "seo_title": "",
+  "trending_searches": "",
+  "secure_index_title": "",
+  "hero_title_subtitle": "",
+  "canonical_domain": "",
+  "ga_tracking_id": "",
+  "secure_index_subtitle": ""
 };
 
 export const saveMockSettings = (settings: any) => {
