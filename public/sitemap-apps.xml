@@ -1,6 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamehq.com/app/yono-slots</loc>
+    <lastmod>2026-12-27T04:56:34+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798347102/ymjeui6h2jtwuedcxnph.webp</image:loc>
+      <image:title>YONO SLOTS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/jaiho-777</loc>
+    <lastmod>2026-12-27T04:50:39+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798346699/nufoxuhbo6bpbj6ko0qw.png</image:loc>
+      <image:title>JAIHO 777</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/spin-crush</loc>
+    <lastmod>2026-12-27T04:44:04+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798346384/agz4s8mgyofmb0my6qdz.png</image:loc>
+      <image:title>SPIN CRUSH</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/jaiho-91</loc>
+    <lastmod>2026-12-27T04:38:18+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798345933/mifmxviygvq0cjqgp5vx.webp</image:loc>
+      <image:title>JAIHO 91</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/love-rummy</loc>
+    <lastmod>2026-12-27T04:31:09+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798345515/cnxkaprem7jqia3qxvrt.webp</image:loc>
+      <image:title>Love Rummy</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamehq.com/app/ever-777</loc>
     <lastmod>2026-12-26T18:24:49+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -12,7 +62,7 @@
   </url>
   <url>
     <loc>https://my.yonogamehq.com/app/jaiho-rummy</loc>
-    <lastmod>2026-12-26T18:24:39+00:00</lastmod>
+    <lastmod>2026-12-26T18:24:41+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -22,7 +72,7 @@
   </url>
   <url>
     <loc>https://my.yonogamehq.com/app/slots-winner</loc>
-    <lastmod>2026-12-26T18:24:28+00:00</lastmod>
+    <lastmod>2026-12-26T18:24:30+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -32,7 +82,7 @@
   </url>
   <url>
     <loc>https://my.yonogamehq.com/app/spin-winner</loc>
-    <lastmod>2026-12-26T18:24:14+00:00</lastmod>
+    <lastmod>2026-12-26T18:24:15+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -42,7 +92,7 @@
   </url>
   <url>
     <loc>https://my.yonogamehq.com/app/spin-101</loc>
-    <lastmod>2026-12-26T18:23:50+00:00</lastmod>
+    <lastmod>2026-12-26T18:23:52+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
