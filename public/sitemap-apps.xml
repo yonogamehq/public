@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://my.yonogamehq.com/app/789-jackpots</loc>
+    <lastmod>2026-12-28T05:03:23+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798433900/opnpaszgzwmhbm66vxmf.webp</image:loc>
+      <image:title>789 JACKPOTS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://my.yonogamehq.com/app/kkk-rummy</loc>
+    <lastmod>2026-12-28T04:57:04+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798433539/yoqg9pec0f4v35bbpall.png</image:loc>
+      <image:title>KKK RUMMY</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://my.yonogamehq.com/app/joy-rummy</loc>
     <lastmod>2026-12-28T03:54:16+00:00</lastmod>
     <changefreq>daily</changefreq>

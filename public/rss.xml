@@ -5,12 +5,28 @@
     <link>https://my.yonogamehq.com/</link>
     <atom:link href="https://my.yonogamehq.com/rss.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Latest applications and news updates]]></description>
-    <lastBuildDate>Mon, 28 Dec 2026 03:54:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:03:23 GMT</lastBuildDate>
     <image>
       <url>https://res.cloudinary.com/o3latewb/image/upload/f_png,q_auto:best,w_144,h_144,c_pad,b_transparent/v1798282138/vvnlx6dvnmk44pzcofsw.png</url>
       <title><![CDATA[YonoGameHQ Updates]]></title>
       <link>https://my.yonogamehq.com/</link>
     </image>
+    <item>
+      <title><![CDATA[789 JACKPOTS]]></title>
+      <link>https://my.yonogamehq.com/app/789-jackpots</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/789-jackpots</guid>
+      <category><![CDATA[Yono Slots, Yono Card]]></category>
+      <description><![CDATA[Explore 789 Jackpots v1.0.0 (23.1 MB) by SUOLULA TECH ENTERPRISES. See how its quick-session mini-games, daily boosts and Game Vault tracker.]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:03:23 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[KKK RUMMY]]></title>
+      <link>https://my.yonogamehq.com/app/kkk-rummy</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/kkk-rummy</guid>
+      <category><![CDATA[Yono Slots, Yono Card]]></category>
+      <description><![CDATA[Explore KKK Rummy v2.3.1 (37 MB). Learn how its 13-card Indian Rummy rules,Meld Lock sorting,offline Solo Bot Tables,and lightweight Android controls work.]]></description>
+      <pubDate>Mon, 28 Dec 2026 04:57:04 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[JOY RUMMY]]></title>
       <link>https://my.yonogamehq.com/app/joy-rummy</link>
