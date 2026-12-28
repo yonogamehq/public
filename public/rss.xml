@@ -5,12 +5,36 @@
     <link>https://my.yonogamehq.com/</link>
     <atom:link href="https://my.yonogamehq.com/rss.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Latest applications and news updates]]></description>
-    <lastBuildDate>Sun, 27 Dec 2026 14:54:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:54:16 GMT</lastBuildDate>
     <image>
       <url>https://res.cloudinary.com/o3latewb/image/upload/f_png,q_auto:best,w_144,h_144,c_pad,b_transparent/v1798282138/vvnlx6dvnmk44pzcofsw.png</url>
       <title><![CDATA[YonoGameHQ Updates]]></title>
       <link>https://my.yonogamehq.com/</link>
     </image>
+    <item>
+      <title><![CDATA[JOY RUMMY]]></title>
+      <link>https://my.yonogamehq.com/app/joy-rummy</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/joy-rummy</guid>
+      <category><![CDATA[Yono Slots]]></category>
+      <description><![CDATA[Explore Joy Rummy v1.2.2 (19.5 MB) by S.K.PRINTERS. See how this lightweight Android 7.0+ card hub blends Rummy Gold & global leaderboards.]]></description>
+      <pubDate>Mon, 28 Dec 2026 03:54:16 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[WIN RUMMY]]></title>
+      <link>https://my.yonogamehq.com/app/win-rummy</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/win-rummy</guid>
+      <category><![CDATA[Yono Slots, Yono Card]]></category>
+      <description><![CDATA[Explore Win Rummy v1.0 (23.2 MB) by Z'Zack Z'Zakv. Learn how its offline Indian Rummy tables, fantasy spinning wheel and Android 6.0+ support.]]></description>
+      <pubDate>Mon, 28 Dec 2026 03:47:40 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[GOGO RUMMY]]></title>
+      <link>https://my.yonogamehq.com/app/gogo-rummy</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/gogo-rummy</guid>
+      <category><![CDATA[Yono Slots, Yono Card]]></category>
+      <description><![CDATA[Explore GOGO Rummy v1.0.1 (26.2 MB). Learn how this offline Android 6.0+ build pairs traditional Indian Rummy with quick tile, symbol, and number puzzles]]></description>
+      <pubDate>Mon, 28 Dec 2026 03:41:47 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[YONO RUMMY]]></title>
       <link>https://my.yonogamehq.com/app/yono-rummy</link>
