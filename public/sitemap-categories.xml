@@ -1,15 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://example.com/categories</loc>
-    <lastmod>2026-09-01T00:00:00+00:00</lastmod>
+    <loc>https://yonogamehq.com/categories</loc>
+    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_512/v1798282138/vvnlx6dvnmk44pzcofsw.png</image:loc>
+      <image:title>App Categories – Browse Card &amp; Casual Games</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://example.com/new-apps</loc>
-    <lastmod>2026-09-01T00:00:00+00:00</lastmod>
+    <loc>https://yonogamehq.com/new-apps</loc>
+    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_512/v1798282138/vvnlx6dvnmk44pzcofsw.png</image:loc>
+      <image:title>New Apps Directory – Latest Game Listings</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yonogamehq.com/category/yono-slots</loc>
+    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798304622/ufaf0zogbqfdssrb69io.png</image:loc>
+      <image:title>YonoGameHQ - Yono Slots</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yonogamehq.com/category/yono-card</loc>
+    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/o3latewb/image/upload/f_auto,q_auto,w_800/v1798308370/gxgpdjuncut5knctclxn.webp</image:loc>
+      <image:title>YonoGameHQ - Yono Card</image:title>
+    </image:image>
   </url>
 </urlset>
