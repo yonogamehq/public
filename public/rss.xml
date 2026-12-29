@@ -5,12 +5,20 @@
     <link>https://my.yonogamehq.com/</link>
     <atom:link href="https://my.yonogamehq.com/rss.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Latest applications and news updates]]></description>
-    <lastBuildDate>Mon, 28 Dec 2026 05:03:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:06:50 GMT</lastBuildDate>
     <image>
       <url>https://res.cloudinary.com/o3latewb/image/upload/f_png,q_auto:best,w_144,h_144,c_pad,b_transparent/v1798282138/vvnlx6dvnmk44pzcofsw.png</url>
       <title><![CDATA[YonoGameHQ Updates]]></title>
       <link>https://my.yonogamehq.com/</link>
     </image>
+    <item>
+      <title><![CDATA[SPIN 101]]></title>
+      <link>https://my.yonogamehq.com/app/spin-101</link>
+      <guid isPermaLink="true">https://my.yonogamehq.com/app/spin-101</guid>
+      <category><![CDATA[Yono Slots]]></category>
+      <description><![CDATA[Overview on YonoGameHQ. Explore its predictive wheel mechanics, offline arcade modes, virtual coin structure, and basic APK safety tips.]]></description>
+      <pubDate>Mon, 28 Dec 2026 12:06:50 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[789 JACKPOTS]]></title>
       <link>https://my.yonogamehq.com/app/789-jackpots</link>
@@ -202,14 +210,6 @@
       <category><![CDATA[Yono Slots]]></category>
       <description><![CDATA[Explore Spin Winner v4.1.2. Learn how its spinning-top arena physics, custom part tuning, offline tournament brackets, and one-thumb launch controls work.]]></description>
       <pubDate>Sat, 26 Dec 2026 18:24:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SPIN 101]]></title>
-      <link>https://my.yonogamehq.com/app/spin-101</link>
-      <guid isPermaLink="true">https://my.yonogamehq.com/app/spin-101</guid>
-      <category><![CDATA[Yono Slots]]></category>
-      <description><![CDATA[Overview on YonoGameHQ. Explore its predictive wheel mechanics, offline arcade modes, virtual coin structure, and basic APK safety tips.]]></description>
-      <pubDate>Sat, 26 Dec 2026 18:23:52 GMT</pubDate>
     </item>
   </channel>
 </rss>
