@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://yonogamehq.com/</loc>
-    <lastmod>2026-12-31T05:03:58+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/</loc>
+    <lastmod>2026-12-31T08:38:28+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -11,8 +11,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/news</loc>
-    <lastmod>2026-12-31T05:03:58+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/news</loc>
+    <lastmod>2026-12-31T08:38:28+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -21,7 +21,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/videos</loc>
+    <loc>https://my.yonogamehq.com/videos</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -31,7 +31,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/about</loc>
+    <loc>https://my.yonogamehq.com/about</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -41,7 +41,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/contact</loc>
+    <loc>https://my.yonogamehq.com/contact</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -51,7 +51,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/faq</loc>
+    <loc>https://my.yonogamehq.com/faq</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -61,7 +61,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/privacy</loc>
+    <loc>https://my.yonogamehq.com/privacy</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
@@ -71,7 +71,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/terms</loc>
+    <loc>https://my.yonogamehq.com/terms</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
@@ -81,7 +81,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/disclaimer</loc>
+    <loc>https://my.yonogamehq.com/disclaimer</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
@@ -91,7 +91,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/notice</loc>
+    <loc>https://my.yonogamehq.com/notice</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
@@ -101,7 +101,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/ethics</loc>
+    <loc>https://my.yonogamehq.com/ethics</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
@@ -111,7 +111,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/responsibility</loc>
+    <loc>https://my.yonogamehq.com/responsibility</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
@@ -121,7 +121,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/report-removal</loc>
+    <loc>https://my.yonogamehq.com/report-removal</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>

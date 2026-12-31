@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://yonogamehq.com/sitemap-apps.xml</loc>
-    <lastmod>2026-12-29T06:18:43+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/sitemap-apps.xml</loc>
+    <lastmod>2026-12-31T08:32:19+00:00</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://yonogamehq.com/sitemap-categories.xml</loc>
-    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/sitemap-categories.xml</loc>
+    <lastmod>2026-12-31T08:32:19+00:00</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://yonogamehq.com/sitemap-static.xml</loc>
-    <lastmod>2026-12-31T05:03:58+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/sitemap-static.xml</loc>
+    <lastmod>2026-12-31T08:38:28+00:00</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://yonogamehq.com/sitemap-news.xml</loc>
-    <lastmod>2026-12-31T05:03:58+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/sitemap-news.xml</loc>
+    <lastmod>2026-12-31T08:38:28+00:00</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://yonogamehq.com/sitemap-developers.xml</loc>
+    <loc>https://my.yonogamehq.com/sitemap-developers.xml</loc>
     <lastmod>2026-12-29T08:04:48+00:00</lastmod>
   </sitemap>
 </sitemapindex>

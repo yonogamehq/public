@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://yonogamehq.com/categories</loc>
-    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/categories</loc>
+    <lastmod>2026-12-31T08:32:19+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -11,8 +11,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/new-apps</loc>
-    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/new-apps</loc>
+    <lastmod>2026-12-31T06:14:01+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -21,8 +21,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/category/yono-slots</loc>
-    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/category/yono-slots</loc>
+    <lastmod>2026-12-31T06:14:01+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -31,8 +31,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://yonogamehq.com/category/yono-card</loc>
-    <lastmod>2026-12-29T08:04:48+00:00</lastmod>
+    <loc>https://my.yonogamehq.com/category/yono-card</loc>
+    <lastmod>2026-12-31T08:32:19+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <image:image>
